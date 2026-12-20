@@ -1,0 +1,24 @@
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Ask anything about studying for a Salesforce certification. Please don't paste real exam questions or dump content.
+  - type: dropdown
+    id: exam
+    attributes:
+      label: Which exam is it about?
+      options:
+        - Platform Administrator
+        - Platform App Builder
+        - Platform Developer
+        - Agentforce Specialist
+        - Other or general
+    validations:
+      required: true
+  - type: textarea
+    id: question
+    attributes:
+      label: Your question
+      description: What are you stuck on? Say what you already tried or read.
+    validations:
+      required: true

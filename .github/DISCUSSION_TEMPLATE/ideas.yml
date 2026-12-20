@@ -1,0 +1,23 @@
+title: "[Idea] "
+body:
+  - type: markdown
+    attributes:
+      value: Thanks for helping shape SF Dev Notes. Ideas with the most upvotes get built first.
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What kind of idea is it?
+      options:
+        - A new practice exam
+        - A topic or note I want explained
+        - A feature for the practice exams
+        - Something else
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: Your idea
+      description: What should we add or change, and how would it help you study?
+    validations:
+      required: true
