@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://sfdevnotes.com/practice-tests/"><img src="https://img.shields.io/badge/practice%20exams-free-fbbf24?style=for-the-badge&labelColor=15213d" alt="Practice exams: free"></a>
-  <a href="https://sfdevnotes.com/practice-tests/"><img src="https://img.shields.io/badge/questions-960%20original-fbbf24?style=for-the-badge&labelColor=15213d" alt="960 original questions"></a>
+  <a href="https://sfdevnotes.com/practice-tests/"><img src="https://img.shields.io/badge/questions-2%2C880%20original-fbbf24?style=for-the-badge&labelColor=15213d" alt="2,880 original questions"></a>
 </p>
 
 # SF Dev Notes community
@@ -15,10 +15,15 @@ A friendly place to study for Salesforce certifications together. Take a free pr
 
 | Exam | Questions | Time | Pass mark |
 |---|---|---|---|
-| [Platform Administrator](https://sfdevnotes.com/practice-tests/platform-administrator/) | 4 sets of 60 | 105 min | 68% |
-| [Platform App Builder](https://sfdevnotes.com/practice-tests/platform-app-builder/) | 4 sets of 60 | 105 min | 73% |
-| [Platform Developer](https://sfdevnotes.com/practice-tests/platform-developer/) | 4 sets of 60 | 105 min | 68% |
-| [Agentforce Specialist](https://sfdevnotes.com/practice-tests/agentforce-specialist/) | 4 sets of 60 | 105 min | 72% |
+| [Platform Administrator](https://sfdevnotes.com/practice-tests/platform-administrator/) | 6 sets of 60 | 105 min | 68% |
+| [Platform Administrator II](https://sfdevnotes.com/practice-tests/platform-administrator-ii/) | 6 sets of 60 | 105 min | 65% |
+| [Platform App Builder](https://sfdevnotes.com/practice-tests/platform-app-builder/) | 6 sets of 60 | 105 min | 73% |
+| [Platform Developer](https://sfdevnotes.com/practice-tests/platform-developer/) | 6 sets of 60 | 105 min | 68% |
+| [Platform Developer II](https://sfdevnotes.com/practice-tests/platform-developer-ii/) | 6 sets of 60 | 120 min | 70% |
+| [Agentforce Specialist](https://sfdevnotes.com/practice-tests/agentforce-specialist/) | 6 sets of 60 | 105 min | 72% |
+| [Agentforce Service Consultant](https://sfdevnotes.com/practice-tests/service-cloud-consultant/) | 4 sets of 60 | 105 min | 78% |
+| [Agentforce Sales Consultant](https://sfdevnotes.com/practice-tests/sales-cloud-consultant/) | 4 sets of 60 | 105 min | 73% |
+| [Data 360 Consultant](https://sfdevnotes.com/practice-tests/data-360-consultant/) | 4 sets of 60 | 105 min | 70% |
 
 Every exam is free, needs no sign-up, and shows your score by section as soon as you finish. Start again and you get questions you have not seen yet.
 
